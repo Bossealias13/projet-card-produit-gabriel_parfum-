@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root {
+    --frances: 'Fraunces', sans-serif;
+    --montserrat: 'Montserrat', sans-serif;
+    --green: hsl(158, 36%, 37%);
+    --green-pure: hsl(158, 42%, 18%);
+    --Noir: hsl(212, 21%, 14%);
+    --Gris: hsl(228, 12%, 48%);
+    --Crème: hsl(30, 38%, 92%);
+    --Blanc: hsl(0, 0%, 100%);
+}
+body {
+    background-color: var(--Crème);
+    color: var(--Gris);
+    font-family: var(--montserrat);
+    font-size: 14px;
+}
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 12px;
+    margin-bottom: 40px;
+    min-height: 100vh;
+}
+.card {
+    background-color: var(--Blanc);
+    border-radius: 7px;
+    overflow: hidden;
+    max-width: 340px;
+}
+.img-card img {
+    width: 100%;
+    height: auto;
+}
+.contents-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 25px;
+}
+.title-card {
+    font-family: var(--frances);
+    color: var(--Noir);
+    font-weight: 700;
+    line-height: 1;
+}
+
+.prices {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.old-price {
+    font-size: 10px;
+    font-weight: 500;
+}
+.current-price {
+    font-family: var(--frances);
+    color: var(--green);
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.btn-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: var(--Blanc);
+    width: 100%;
+    height: 37px;
+    background-color: var(--green);
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+    transition: background-color 0.3s ease;
+}
+.btn-card:hover {
+    background-color: var(--green-pure);
+}
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    padding: 5px;
+}
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+@media (min-width: 769px) {
+    .card {
+        display: flex;
+        flex-direction: row;
+        max-width: 500px;
+    }
+    .img-card img {
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+        display: block;
+    }
+    .img-card, .contents-card {
+        flex: 1;
+    }
+
+}
